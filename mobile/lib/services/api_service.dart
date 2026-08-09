@@ -4,7 +4,7 @@ import 'package:http/http.dart' as http;
 import 'courses_data.dart';
 
 class ApiConfig {
-  static const String baseUrl = 'http://10.0.2.2:5000'; // Standard Android emulator localhost route
+  static const String baseUrl = 'https://pdd-vvys.onrender.com';
 }
 
 class AuthProvider extends ChangeNotifier {

@@ -11,7 +11,7 @@ import ProfileEdit from './components/ProfileEdit';
 import AboutFaq from './components/AboutFaq';
 import AdminDashboard from './components/AdminDashboard';
 
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = 'https://pdd-vvys.onrender.com';
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem('token') || '');
